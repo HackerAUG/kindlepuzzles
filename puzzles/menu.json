@@ -1,0 +1,154 @@
+{
+	"items": [
+	{
+		"name": "Kindle Puzzle Collection",
+		"priority": 0,
+		"items": [
+		{
+			"name": "Pegs Solitaire",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/pegs",
+			"status": false
+		},
+		{
+			"name": "Slant",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/slant",
+			"status": false
+		},
+        {
+			"name": "Tents",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/tents",
+			"status": false
+		},
+		{
+			"name": "Net",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/net",
+			"status": false
+		},
+		{
+			"name": "NetSlide",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/netslide",
+			"status": false
+		},
+		{
+			"name": "Fifteen",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/fifteen",
+			"status": false
+		},
+		{
+			"name": "Sixteen",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/sixteen",
+			"status": false
+		},
+		{
+			"name": "Flip",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/flip",
+			"status": false
+		},
+		{
+			"name": "Untangle",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/untangle",
+			"status": false
+		},
+		{
+			"name": "Same game",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/same",
+			"status": false
+		},
+		{
+			"name": "Maps (4 color)",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/maps",
+			"status": false
+		},
+		{
+			"name": "Cube",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/cube",
+			"status": false
+		},
+		{
+			"name": "Galaxies",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/galaxies",
+			"status": false
+		},
+		{
+			"name": "Rectangles",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/rectangles",
+			"status": false
+		},
+		{
+			"name": "Bridges",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/bridges",
+			"status": false
+		},
+		{
+			"name": "Dominosa",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/dominosa",
+			"status": false
+		},
+		{
+			"name": "Loopy",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/loopy",
+			"status": false
+		},
+		{
+			"name": "Inertia",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/inertia",
+			"status": false
+		},
+		{
+			"name": "Lighthouses",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/lightup",
+			"status": false
+		},
+		{
+			"name": "Signposts",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/signpost",
+			"status": false
+		},
+		{
+			"name": "Singles",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/singles",
+			"status": false
+		},
+		{
+			"name": "Twiddle",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/twiddle",
+			"status": false
+		},
+		{
+			"name": "Black box",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/blackbox",
+			"status": false
+		},
+		{
+			"name": "Unruly",
+			"priority": 2,
+			"action": "/mnt/us/extensions/puzzles/unruly",
+			"status": false
+		}
+    	]
+	}
+	]
+}
